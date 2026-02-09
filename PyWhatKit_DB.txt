@@ -1,0 +1,15 @@
+Date: 10/2/2026
+Time: 1:7
+Phone Number: +919979548193
+Message: 🚀 *Daily Coding Challenge - Day #97*📝 *Problem: Number of Matching Subsequences*Difficulty: MediumGiven a string `s` and an array of strings `words`, return <em>the number of</em> `words[i]` <em>that is a subsequence of</em> `s`.A *subsequence* of a string is a new string generated from the original string with some characters (can be none) deleted without changing the relative order of the remaining characters.<ul>	<li>For example, `&quot;ace&quot;` is a subsequence of `&quot;abcde&quo...🔗 Full Problem: https://leetcode.com/problems/number-of-matching-subsequences📋 *Examples:*"abcde"["a","bb","acd","ace"]"dsahjpjauf"["ahjpjau","ja","ahbwzgqnuk","tnmlanowax"]💡 *Swift Solution:*```swiftfunc solveNumberofMatchingSubsequences(input: [Int]) -> Int { // TODO: Implement your solution here // Consider: Two pointers, HashMap, DP, or Sliding Window return 0}// Time: O(n) | Space: O(1)// Hint: Think about optimal data structures```Good luck! 💪 Try solving it yourself first!
+--------------------
+Date: 10/2/2026
+Time: 1:14
+Phone Number: +919979548193
+Message: Daily Coding Challenge - Day #200Problem: Number of Matching SubsequencesDifficulty: MediumGiven a string `s` and an array of strings `words`, return <em>the number of</em> `words[i]` <em>that is a subsequence of</em> `s`.A *subsequence* of a string is a new string generated from the original string with some characters (can be none) deleted without changing the relative order of the remaining characters.	- For example, `&quot;ace&quot;` is a subsequence of `&quot;abcde&quot;`....Full Problem: https://leetcode.com/problems/number-of-matching-subsequencesExamples:"abcde"["a","bb","acd","ace"]"dsahjpjauf"["ahjpjau","ja","ahbwzgqnuk","tnmlanowax"]Swift Solution:func solveNumberofMatchingSubsequences(input: [Int]) -> Int { // TODO: Implement your solution here // Consider: Two pointers, HashMap, DP, or Sliding Window return 0}// Time: O(n) | Space: O(1)// Hint: Think about optimal data structuresGood luck! Try solving it yourself first!
+--------------------
+Date: 10/2/2026
+Time: 1:19
+Phone Number: +919979548193
+Message: Daily Coding Challenge - Day #203Problem: Number of Matching SubsequencesDifficulty: MediumGiven a string `s` and an array of strings `words`, return <em>the number of</em> `words[i]` <em>that is a subsequence of</em> `s`.A *subsequence* of a string is a new string generated from the original string with some characters (can be none) deleted without changing the relative order of the remaining characters.	- For example, `&quot;ace&quot;` is a subsequence of `&quot;abcde&quot;`....Full Problem: https://leetcode.com/problems/number-of-matching-subsequencesExamples:"abcde"["a","bb","acd","ace"]"dsahjpjauf"["ahjpjau","ja","ahbwzgqnuk","tnmlanowax"]Swift Solution:func solveNumberofMatchingSubsequences(input: [Int]) -> Int { // TODO: Implement your solution here // Consider: Two pointers, HashMap, DP, or Sliding Window return 0}// Time: O(n) | Space: O(1)// Hint: Think about optimal data structuresGood luck! Try solving it yourself first!
+--------------------
